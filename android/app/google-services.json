@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1053946881642",
+    "project_id": "lifehub-cea0f",
+    "storage_bucket": "lifehub-cea0f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1053946881642:android:6695283759a595bc498c13",
+        "android_client_info": {
+          "package_name": "com.example.mini_projet_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBhjggQGYr-fygc3-HCge0e0GBB3URDANw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
